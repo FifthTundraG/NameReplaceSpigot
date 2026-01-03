@@ -1,0 +1,7 @@
+name: NameReplace
+version: '3.1'
+main: me.frogtato.namereplace.spigot.NameReplaceSpigot
+api-version: '1.21'
+authors: [ FifthTundraG ]
+description: Allows replacing a player's name with another name
+website: https://modrinth.com/mod/namereplace
